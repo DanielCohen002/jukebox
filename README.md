@@ -13,6 +13,7 @@ Package name `com.djcohen.voiceplay`. Needs Android 11 or newer.
 What it does:
 
 - Say "Hey Google, open Jukebox", then e.g. "play Radiohead on Metrolist", "play jazz on AIMP", "play Creep on YMusic", "pause", "next".
+- Android Auto: Jukebox shows up as a media app, so in the car you can say "Hey Google, play Creep on Jukebox". It hands the request to Metrolist, YMusic or AIMP and mirrors their now-playing info and buttons on the car screen. Turn on notification access for Jukebox so the car screen can follow the player.
 - Optional always-on mode: an offline Vosk wake phrase (default "hey jukebox") listens in a foreground service, then Google SpeechRecognizer takes the command.
 - Metrolist and YMusic are driven through its media3 MediaBrowser/MediaController; AIMP through its MediaBrowserService, with a play-from-search intent fallback. Only the apps that are installed are offered.
 

@@ -21,8 +21,8 @@ android {
         applicationId = "com.djcohen.voiceplay"
         minSdk = 30
         targetSdk = 36
-        versionCode = 9
-        versionName = "1.3.1"
+        versionCode = 10
+        versionName = "1.4.0"
         ndk { abiFilters += listOf("arm64-v8a") }
     }
 

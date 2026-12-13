@@ -34,6 +34,20 @@
             </intent-filter>
         </activity>
 
+        <!-- Android Auto / Assistant: makes Jukebox a media app ("Hey Google, play Creep on Jukebox") -->
+        <meta-data
+            android:name="com.google.android.gms.car.application"
+            android:resource="@xml/automotive_app_desc" />
+
+        <service
+            android:name=".JukeboxAutoService"
+            android:exported="true"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.media.browse.MediaBrowserService" />
+            </intent-filter>
+        </service>
+
         <service
             android:name=".WakeService"
             android:exported="false"
